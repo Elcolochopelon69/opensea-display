@@ -2,20 +2,142 @@
 <html lang="es">
 <head>
   <meta charset="utf-8" />
-  <title>Elcolochopelon69 - OpenSea Display</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elcolochopelon69 — OpenSea Display</title>
+  <meta name="description" content="Arte digital y colecciones. Página oficial para OpenSea (Display).">
+  <style>
+    /* ===== Reset corto ===== */
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family: system-ui, Arial, sans-serif;
+      min-height:100svh;
+      color:#eaeaea;
+      display:flex; align-items:center; justify-content:center;
+      padding:28px;
+      /* Fondo animado */
+      background: radial-gradient(1200px 600px at 10% 10%, #0f2530 0%, #0b0b0b 55%, #000 100%);
+      animation: pulseBg 10s ease-in-out infinite alternate;
+    }
+    @keyframes pulseBg{
+      from{background-position: 0% 0%}
+      to{background-position: 100% 100%}
+    }
+
+    /* ===== Card principal ===== */
+    .card{
+      width:min(900px, 100%);
+      background:rgba(15,15,15,.75);
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:18px;
+      padding:28px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 40px rgba(0,0,0,.6);
+    }
+
+    /* Header */
+    .badge{
+      display:inline-block;
+      font-size:12px; letter-spacing:.12em;
+      color:#9be7ff; border:1px solid #0cf; padding:6px 10px; border-radius:999px;
+      text-transform:uppercase; margin-bottom:14px;
+      background:linear-gradient(90deg, rgba(0,255,204,.08), rgba(0,153,255,.08));
+    }
+    h1{
+      font-size:clamp(28px, 5vw, 44px);
+      line-height:1.1; margin-bottom:8px;
+      background: linear-gradient(90deg, #00ffcc, #66aaff);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .type{
+      font-size:clamp(15px, 2.6vw, 18px);
+      color:#b8c6d1; min-height:1.8em;
+      border-left:3px solid #00ffcc; padding-left:10px; margin:10px 0 18px;
+      opacity:.95;
+    }
+
+    /* Botones */
+    .actions{display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 8px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:600;
+      border:1px solid rgba(255,255,255,.12);
+      transition:transform .15s ease, box-shadow .2s ease, border-color .2s ease;
+      background:#101418; color:#eaeaea;
+    }
+    .btn:hover{ transform: translateY(-2px); border-color:#00ffcc; box-shadow:0 8px 24px rgba(0,255,204,.15)}
+    .btn.primary{ background:linear-gradient(90deg,#00ffcc,#0099ff); color:#021014; border:none}
+    .btn.primary:hover{ box-shadow:0 10px 30px rgba(0,153,255,.25)}
+
+    /* Secciones */
+    .section{ margin-top:18px; color:#cdd6dd}
+    .grid{ display:grid; gap:14px; grid-template-columns: 1fr; }
+    @media (min-width:720px){ .grid{ grid-template-columns: 1fr 1fr } }
+
+    .tile{
+      background:#0f1419; border:1px solid rgba(255,255,255,.06);
+      border-radius:14px; padding:14px; min-height:120px;
+    }
+    .muted{ color:#9aa7b2; font-size:14px }
+
+    footer{ margin-top:18px; font-size:13px; color:#8aa0ad }
+    footer a{ color:#8fd6ff; text-decoration:none }
+    footer a:hover{ text-decoration:underline }
+  </style>
 </head>
-<body style="font-family: Arial, sans-serif; background:#111; color:#eee; padding:30px;">
-  <h1>Elcolochopelon69</h1>
-  <p>Proyecto creativo enfocado en colecciones digitales y experimentación con arte en blockchain.</p>
+<body>
+  <main class="card">
+    <span class="badge">Página oficial</span>
+    <h1>Elcolochopelon69</h1>
+    <div id="type" class="type">Arte digital • Blockchain • Misterio controlado</div>
 
-  <h2>Contacto</h2>
-  <ul>
-    <li>Email:  cracsantiago@gmail.com </li>
-    <li>Instagram: <a https://www.instagram.com/romanico092?igsh=NTc4MTIwNjQ2YQ%3D%3D&utm_source=qr/a></li>
-    <li>Twitter/X: <a  https://x.com/baby__69_0?s=21</a></li>
-  </ul>
+    <div class="actions">
+      <!-- Cambia el href con tu colección cuando la tengas -->
+      <a class="btn primary" href="https://opensea.io/" target="_blank" rel="noopener">Ver colección en OpenSea</a>
+      <a class="btn" href=cracsantiago@gmail.com>Contacto</a>
+      <a class="btn" href="https://github.com/Elcolochopelon69/opensea-display" target="_blank" rel="noopener">Repositorio</a>
+      <a class="btn" href=https://www.instagram.com/romanico092?igsh" target="_blank" rel="noopener">Instagram</a>
+    </div>
 
-  <h2>Uso de la API</h2>
-  <p>Este sitio valida el uso de la API de OpenSea con propósito <strong>Display</strong>.</p>
+    <section class="section grid">
+      <div class="tile">
+        <h3>Sobre el proyecto</h3>
+        <p class="muted">Colecciones digitales con estética oscura y vibra fina. Esta web valida el uso de la API de OpenSea con propósito <b>Display</b>.</p>
+      </div>
+      <div class="tile">
+        <h3>Estado</h3>
+        <p class="muted">Fase inicial. Lanzamientos por tandas. Metadatos públicos y visualización en tiempo real.</p>
+      </div>
+    </section>
+
+    <footer>
+      Repo: <a href="https://github.com/Elcolochopelon69/opensea-display" target="_blank" rel="noopener">github.com/Elcolochopelon69/opensea-display</a>
+    </footer>
+  </main>
+
+  <!-- Typewriter simple -->
+  <script>
+    const lines = [
+      "Arte digital • Blockchain • Misterio controlado",
+      "Oscuro, limpio y con presencia",
+      "Display via OpenSea API — sin drama"
+    ];
+    let i = 0, j = 0, erasing = false, el = document.getElementById('type');
+
+    function tick(){
+      const word = lines[i];
+      if(!erasing){
+        j++;
+        el.textContent = word.slice(0, j);
+        if(j === word.length){ erasing = true; setTimeout(tick, 1400); return; }
+      }else{
+        j--;
+        el.textContent = word.slice(0, j);
+        if(j === 0){ erasing = false; i = (i+1) % lines.length; }
+      }
+      setTimeout(tick, erasing ? 28 : 36);
+    }
+    tick();
+  </script>
 </body>
 </html>
+<img src="logo.png" alt="Logo" style="width:84px;height:84px;border-radius:12px;margin:6px 0 10px;object-fit:cover;border:1px solid rgba(255,255,255,.1)">
